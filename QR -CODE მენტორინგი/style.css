@@ -1,0 +1,56 @@
+body {
+    background-color: #D6E2F0;  
+    overflow: hidden; 
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+width: 320px;
+
+margin:100px 560px 100px 560px;
+
+border-radius:  20px;
+background-color: #FFFFFF;
+display: flex;
+flex-direction: column;
+padding: 16px 16px 0px 16px;
+}
+.card{
+width: 288px;
+height: 288px;
+border-radius: 10px;
+background: #3274e7;
+padding: 16px;
+    > img {
+        padding: 60px;
+    }
+
+}
+.text h3 {
+    width: 254px;
+    height: 54px;
+    font-family: 'Outfit';
+    font-style: normal ;
+    font-weight: 700;
+    font-size: 21px;
+    text-align: center;
+    padding: 30px 30px  0 33px;
+    margin: 0px;
+    
+}
+.text p {
+    width: 254px;
+    height: 57px;
+    font-family: 'Outfit';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 19px;
+    text-align: center;
+    margin: 16px 30px  41px 30px;
+    color: #7B879D;
+
+}
